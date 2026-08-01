@@ -1,37 +1,162 @@
 <!doctype html>
-<html class="no-js" lang="en">
+<html lang="en">
 <head>
 	<meta charset="utf-8">
-	<title>Frank's Portfolio</title>
-	<meta name="Frank Cha's Portfolio" content="A flexbox portfolio of Frank Cha.">
-	<meta name="viewport" content="width=device-width">
-	<meta name="theme-color" content="#ff9900">
+	<title>Bee Frank Cha — Software Developer</title>
+	<meta name="description" content="Portfolio of Bee Frank Cha, a full-stack, embedded systems, and database software developer.">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#1b4965">
 	<link rel="stylesheet" href="css/styles.css">
 	<link rel="icon" href="favicon.png">
 </head>
 <body>
 
-<div class="Wrapper">
-	<div class="Items Content">
-	Contents go here
+<header class="site-header">
+	<div class="container header-inner">
+		<div class="brand">
+			<h1>Bee Frank Cha</h1>
+			<p class="title">Full-Stack &amp; Embedded Software Developer</p>
+		</div>
+		<nav aria-label="Primary">
+			<a href="#about">About</a>
+			<a href="#experience">Experience</a>
+			<a href="#skills">Skills</a>
+			<a href="#education">Education</a>
+			<a href="#contact">Contact</a>
+		</nav>
 	</div>
+</header>
 
-	<div class="Items SideOne">
-	Sidebar One go here
-	</div>
+<main class="container">
 
-	<div class="Items SideTwo">
-	Sidebar Two go here
-	</div>
+	<section id="about" aria-labelledby="about-heading">
+		<h2 id="about-heading">About</h2>
+		<p>
+			Agile software developer with experience in full-stack development, embedded systems, and
+			database engineering and analysis across government, federal, and private sectors. Ability to
+			deliver solutions from firmware development in C and C++ to web application development in
+			.NET Core C#. Strong foundation in SQL, REST API integration, and data-driven reporting. Adept
+			at collaborating in teams to solve technical challenges and deliver impactful solutions.
+		</p>
+	</section>
 
-	<div class="Items Header">
-	Header go here
-	</div>
+	<section id="experience" aria-labelledby="experience-heading">
+		<h2 id="experience-heading">Experience</h2>
 
-	<div class="Items Footer">
-	Footer go here
+		<article class="job">
+			<div class="job-heading">
+				<h3>IT Specialist</h3>
+				<span class="dates">December 2024 – Present</span>
+			</div>
+			<p class="employer">U.S. Small Business Administration — Fresno District | Fresno, CA</p>
+			<ul>
+				<li>Design and develop an internal loan tracking system in .NET Core C#, enabling managers to monitor loan processing volumes and average processing times</li>
+				<li>Build interactive dashboards and automated workflows using Power BI and Power Automate to support data-driven decision making</li>
+				<li>Apply Agile/Scrum practices using Jira for sprint planning and bug tracking</li>
+				<li>Collaborate with IT staff across nationwide SBA district offices using Jira, Microsoft Teams, and GitHub</li>
+			</ul>
+		</article>
+
+		<article class="job">
+			<div class="job-heading">
+				<h3>Programming and Database Analyst</h3>
+				<span class="dates">June 2022 – November 2024</span>
+			</div>
+			<p class="employer">Fresno County Superior Court | Fresno, CA</p>
+			<ul>
+				<li>Maintained and optimized stored procedures in Microsoft SQL Server with automated report delivery via SSRS</li>
+				<li>Collaborated with neighboring county court IT teams to implement an electronic warrant request API in .NET C#</li>
+				<li>Developed a C++ automation script to extract, organize, and archive 10,000+ scanned court documents daily</li>
+				<li>Migrated a legacy Microsoft Access database to Microsoft SQL Server, improving scalability and data integrity</li>
+				<li>Integrated with the California State Justice Department API using REST architecture and API key authentication</li>
+			</ul>
+		</article>
+
+		<article class="job">
+			<div class="job-heading">
+				<h3>IT Analyst</h3>
+				<span class="dates">June 2021 – June 2022</span>
+			</div>
+			<p class="employer">Fresno County Department of Public Works &amp; Planning | Fresno, CA</p>
+			<ul>
+				<li>Analyzed spatial and operational data to design, plot, and produce maps using ArcGIS Pro</li>
+				<li>Developed department reports using Crystal Reports backed by SQL Server stored procedures</li>
+				<li>Identified and resolved duplicate row issues in SQL queries, improving reporting accuracy</li>
+				<li>Maintained the department's public-facing website and GIS Portal</li>
+			</ul>
+		</article>
+
+		<article class="job">
+			<div class="job-heading">
+				<h3>IT Consultant — Embedded Systems Developer</h3>
+				<span class="dates">2016 – 2022 (concurrent part-time)</span>
+			</div>
+			<p class="employer">Electronic Solutions Plus | Fresno, CA</p>
+			<ul>
+				<li>Developed firmware in C for embedded PCB systems monitoring industrial and agricultural telemetry data</li>
+				<li>Engineered parsing logic converting raw data and network packets into human-readable formats</li>
+				<li>Led hardware platform migration from custom PCB boards to Raspberry Pi, reducing hardware costs</li>
+			</ul>
+		</article>
+	</section>
+
+	<section id="skills" aria-labelledby="skills-heading">
+		<h2 id="skills-heading">Skills</h2>
+		<div class="skills-grid">
+			<div>
+				<h3>Languages</h3>
+				<p>C, C++, C#, VBA, HTML, CSS, JavaScript</p>
+			</div>
+			<div>
+				<h3>Frameworks &amp; Libraries</h3>
+				<p>.NET, .NET Core, ASP.NET MVC, Entity Framework, LINQ</p>
+			</div>
+			<div>
+				<h3>Database</h3>
+				<p>Microsoft SQL Server, SSMS, SSRS, Microsoft Access</p>
+			</div>
+			<div>
+				<h3>APIs &amp; Integration</h3>
+				<p>REST APIs, Postman, API key authentication</p>
+			</div>
+			<div>
+				<h3>Tools &amp; Platforms</h3>
+				<p>Power BI, Power Automate, ArcGIS Pro, Visual Studio, Visual Studio Code</p>
+			</div>
+			<div>
+				<h3>Version Control</h3>
+				<p>Git, GitHub, GitLab, branching, pull requests, code reviews</p>
+			</div>
+			<div>
+				<h3>Cloud</h3>
+				<p>Microsoft Azure, AWS (working knowledge)</p>
+			</div>
+			<div>
+				<h3>Methodology</h3>
+				<p>Agile, Scrum, iterative development, sprint planning, stakeholder demos</p>
+			</div>
+		</div>
+	</section>
+
+	<section id="education" aria-labelledby="education-heading">
+		<h2 id="education-heading">Education</h2>
+		<p><strong>Bachelor of Science in Computer Science</strong><br>California State University, Fresno</p>
+	</section>
+
+	<section id="contact" aria-labelledby="contact-heading">
+		<h2 id="contact-heading">Contact</h2>
+		<p>Fresno, CA</p>
+		<p><a href="mailto:frankcha@gmail.com">frankcha@gmail.com</a></p>
+		<p><a href="https://github.com/beecha" target="_blank" rel="noopener">github.com/beecha</a></p>
+	</section>
+
+</main>
+
+<footer class="site-footer">
+	<div class="container">
+		<p>&copy; 2026 Bee Frank Cha</p>
 	</div>
-</div>
+</footer>
 
 </body>
 </html>

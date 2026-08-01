@@ -1,102 +1,185 @@
-html, body
-{
+:root {
+	--color-bg: #f7f9fb;
+	--color-surface: #ffffff;
+	--color-text: #1c2733;
+	--color-muted: #55647a;
+	--color-accent: #1b4965;
+	--color-accent-light: #5fa8d3;
+	--color-border: #e1e6ec;
+	--max-width: 48rem;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html, body {
 	margin: 0;
 	padding: 0;
-	height: 100%;
 }
 
-html
-{
-	min-width: 320px;
+body {
+	font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	color: var(--color-text);
+	background-color: var(--color-bg);
+	line-height: 1.55;
 }
 
+.container {
+	max-width: var(--max-width);
+	margin: 0 auto;
+	padding: 0 1.25rem;
+}
 
-.Wrapper
-{
-	background-color: indigo;
+a {
+	color: var(--color-accent);
+}
+
+/* Header */
+
+.site-header {
+	background-color: var(--color-accent);
+	color: #ffffff;
+}
+
+.header-inner {
+	padding: 1.5rem 1.25rem;
+}
+
+.site-header h1 {
+	margin: 0;
+	font-size: 1.5rem;
+}
+
+.site-header .title {
+	margin: 0.25rem 0 1rem;
+	color: #cfe3f0;
+}
+
+.site-header nav {
 	display: flex;
-	flex-direction: column;
+	flex-wrap: wrap;
+	gap: 1rem;
 }
 
-.Items
-{
-	border: 1.5px solid #EBEBEB;
+.site-header nav a {
+	color: #ffffff;
+	text-decoration: none;
+	font-size: 0.95rem;
+	border-bottom: 2px solid transparent;
+	padding-bottom: 0.15rem;
+}
+
+.site-header nav a:hover,
+.site-header nav a:focus {
+	border-bottom-color: var(--color-accent-light);
+}
+
+/* Main sections */
+
+main {
+	padding: 2rem 1.25rem 3rem;
+}
+
+section {
+	margin-bottom: 2.5rem;
+}
+
+section h2 {
+	font-size: 1.25rem;
+	color: var(--color-accent);
+	border-bottom: 1px solid var(--color-border);
+	padding-bottom: 0.4rem;
+	margin-bottom: 1rem;
+}
+
+/* Experience */
+
+.job {
+	margin-bottom: 1.75rem;
+}
+
+.job:last-child {
+	margin-bottom: 0;
+}
+
+.job-heading {
 	display: flex;
-	align-items: center;
-	min-height: 6.25rem;
-	padding: 1rem;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 0.25rem;
 }
 
-.Header
-{
-	background-color: #105B63;
-	order: 1;
+.job-heading h3 {
+	margin: 0;
+	font-size: 1.05rem;
 }
 
-.Content
-{
-	background-color: #FFFAD5;
-	order: 2;
+.job .dates {
+	color: var(--color-muted);
+	font-size: 0.9rem;
+	white-space: nowrap;
 }
 
-.SideOne
-{
-	background-color: #FFD34E;
-	order: 3;
+.job .employer {
+	margin: 0.15rem 0 0.5rem;
+	color: var(--color-muted);
+	font-style: italic;
 }
 
-.SideTwo
-{
-	background-color: #DB9E36;
-	order: 4;
+.job ul {
+	margin: 0;
+	padding-left: 1.25rem;
 }
 
-.Footer
-{
-	background-color: #BD4932;
-	order: 5;
+.job li {
+	margin-bottom: 0.35rem;
 }
 
-body
-{
-	font-family: 'Oswald', sans-serif;
-	color: #000000;
-	background-color: #DFDFEF;
-	min-height: 100%;
+/* Skills */
+
+.skills-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 1.25rem 1.5rem;
 }
 
-@media (min-width: 30rem)
-{
-	.Wrapper
-	{
-		flex-flow: row wrap;
+.skills-grid h3 {
+	margin: 0 0 0.25rem;
+	font-size: 0.95rem;
+	color: var(--color-text);
+}
+
+.skills-grid p {
+	margin: 0;
+	color: var(--color-muted);
+	font-size: 0.92rem;
+}
+
+/* Footer */
+
+.site-footer {
+	background-color: var(--color-surface);
+	border-top: 1px solid var(--color-border);
+	padding: 1.25rem 0;
+}
+
+.site-footer p {
+	margin: 0;
+	color: var(--color-muted);
+	font-size: 0.85rem;
+}
+
+/* Mobile */
+
+@media (max-width: 30rem) {
+	.skills-grid {
+		grid-template-columns: 1fr;
 	}
 
-	.Header
-	{
-		width: 100%;
-	}
-
-	.Content
-	{
-		flex: 1;
-		order: 3;
-	}
-
-	.SideOne
-	{
-		width: 150px;
-		order: 2;
-	}
-
-	.SideTwo
-	{
-		width: 150px;
-		order: 4;
-	}
-
-	.Footer
-	{
-		width: 100%;
+	.job-heading {
+		flex-direction: column;
+		align-items: flex-start;
 	}
 }
