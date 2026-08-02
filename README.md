@@ -1,6 +1,6 @@
 # Bee Frank Cha — Portfolio Site
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Welcome+To+My+Portfolio;Second+line+of+text)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Welcome+To+My+Portfolio)](https://git.io/typing-svg)
 
 My personal portfolio site, published via GitHub Pages at https://beecha.github.io.
 
