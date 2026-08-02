@@ -22,4 +22,3 @@ they work.
 - `index.html` / `css/styles.css` — the site itself, plain HTML/CSS, no build step
 - `.claude/` — Claude Code configuration (commands, agents, hooks)
 - `CLAUDE.md` — project context Claude Code reads automatically
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=First+line+of+text;Second+line+of+text)](https://git.io/typing-svg)
