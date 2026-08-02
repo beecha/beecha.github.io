@@ -1,5 +1,7 @@
 # Bee Frank Cha — Portfolio Site
 
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Welcome+To+My+Portfolio+Site](https://git.io/typing-svg)
+
 My personal portfolio site, published via GitHub Pages at https://beecha.github.io.
 
 This site was built and developed using [Claude Code](https://claude.com/claude-code) —
@@ -20,3 +22,4 @@ they work.
 - `index.html` / `css/styles.css` — the site itself, plain HTML/CSS, no build step
 - `.claude/` — Claude Code configuration (commands, agents, hooks)
 - `CLAUDE.md` — project context Claude Code reads automatically
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=First+line+of+text;Second+line+of+text)](https://git.io/typing-svg)
