@@ -286,12 +286,6 @@ section {
 	}
 }
 
-.section-intro {
-	margin-top: 0;
-	font-size: 0.95rem;
-	color: var(--color-muted);
-}
-
 /* Cards with hover-highlight / dim-the-rest */
 
 .card-list {
