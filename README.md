@@ -17,8 +17,30 @@ wired up for practice:
 Feel free to clone this repo and poke around at the agents/commands/hooks if you're curious how
 they work.
 
+## How it's built
+
+A hand-written static site: HTML, CSS, and a small amount of vanilla JavaScript. There's no
+framework, no bundler, and no build step. GitHub Pages serves the files straight from `master`.
+
+- **Layout:** a two-column design. The left sidebar (name, pitch, section nav, contact icons) uses
+  CSS `position: sticky` so it stays in place while the right column scrolls through About,
+  Experience, Work Projects, Skills, and Education. On phones it stacks into a single column with
+  pinned section headings.
+- **Hover highlight:** pure CSS. Hovering or tabbing into a card highlights it and dims the others
+  in the same list (`:hover` / `:focus-within`).
+- **Cursor spotlight:** a fixed radial-gradient layer whose position `js/main.js` updates on pointer
+  move. It's turned off on touch devices.
+- **Active nav link:** `js/main.js` uses an `IntersectionObserver` to mark the section on screen.
+- **Progressive enhancement:** the JavaScript only adds polish. With it disabled, all content and
+  navigation still work.
+- **Accessibility:** semantic landmarks and headings, a skip link, visible focus outlines,
+  and `prefers-reduced-motion` support.
+
 ## Structure
 
-- `index.html` / `css/styles.css` — the site itself, plain HTML/CSS, no build step
+- `index.html` — the single page: sticky sidebar plus scrolling content sections
+- `css/styles.css` — all styling (colors are CSS variables at the top of the file)
+- `js/main.js` — small enhancements: cursor spotlight and active-section nav highlight
+- `favicon.png` — site icon
 - `.claude/` — Claude Code configuration (commands, agents, hooks)
 - `CLAUDE.md` — project context Claude Code reads automatically
