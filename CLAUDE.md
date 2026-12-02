@@ -10,10 +10,10 @@ root, so there's nothing to compile or deploy beyond pushing to `master`.
 
 ## Structure
 
-- `index.html` — single page: sticky left sidebar (name, pitch, nav, contact icons) + scrolling About, Experience, Selected Work, Skills, Education
+- `index.html` — single page: sticky left sidebar (name, pitch, nav, contact icons) + scrolling About, Experience, Work Projects, Skills, Education
 - `css/styles.css` — all styling
 - `js/main.js` — small progressive enhancements only (cursor spotlight, active-section nav highlight); the page works without it
-- `favicon.png` — site icon
+- `favicon.svg` — site icon (`</>` code symbol); `favicon.png` (32×32) and `apple-touch-icon.png` (180×180) are PNG copies rendered from it
 
 ## Conventions
 

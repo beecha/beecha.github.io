@@ -41,6 +41,6 @@ framework, no bundler, and no build step. GitHub Pages serves the files straight
 - `index.html` — the single page: sticky sidebar plus scrolling content sections
 - `css/styles.css` — all styling (colors are CSS variables at the top of the file)
 - `js/main.js` — small enhancements: cursor spotlight and active-section nav highlight
-- `favicon.png` — site icon
+- `favicon.svg` — site icon (`</>` code symbol); `favicon.png` (32×32) and `apple-touch-icon.png` (180×180) are PNG copies rendered from it
 - `.claude/` — Claude Code configuration (commands, agents, hooks)
 - `CLAUDE.md` — project context Claude Code reads automatically
