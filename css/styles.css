@@ -1,5 +1,5 @@
 :root {
-	--color-bg: #0f1f2e;
+	--color-bg: #04132b;
 	--color-card-hover: rgba(95, 168, 211, 0.06);
 	--color-text: #a8b8c9;
 	--color-heading: #e2ebf3;
@@ -271,7 +271,7 @@ section {
 	letter-spacing: 0.1em;
 	text-transform: uppercase;
 	color: var(--color-heading);
-	background-color: rgba(15, 31, 46, 0.85);
+	background-color: rgba(4, 19, 43, 0.85);
 	backdrop-filter: blur(8px);
 }
 
