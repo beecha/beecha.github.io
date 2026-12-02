@@ -10,8 +10,9 @@ root, so there's nothing to compile or deploy beyond pushing to `master`.
 
 ## Structure
 
-- `index.html` — single page: About, Experience, Skills, Education, Contact
+- `index.html` — single page: sticky left sidebar (name, pitch, nav, contact icons) + scrolling About, Experience, Selected Work, Skills, Education
 - `css/styles.css` — all styling
+- `js/main.js` — small progressive enhancements only (cursor spotlight, active-section nav highlight); the page works without it
 - `favicon.png` — site icon
 
 ## Conventions
